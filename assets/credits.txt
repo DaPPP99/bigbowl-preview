@@ -1,0 +1,14 @@
+Static preview source notes:
+
+- bigbowl-hero.jpg, bigbowl-food-1.jpg, bigbowl-food-2.jpg, bigbowl-food-3.jpg:
+  Downloaded from the public BigBowl Ludwigsburg website assets for this owner-requested preview.
+  Source: https://www.bigbowl-ludwigsburg.de/
+
+- bigbowl-menu-2025.pdf:
+  Downloaded from the public BigBowl Ludwigsburg menu PDF linked on the menu page.
+  Source: https://www.bigbowl-ludwigsburg.de/menu/
+
+- bigbowl-menu-2025.txt:
+  Locally extracted text from the menu PDF for implementation reference.
+
+Legacy images from the first generic prototype may remain in this folder but are no longer referenced by the BigBowl pages.

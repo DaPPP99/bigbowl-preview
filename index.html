@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BigBowl Ludwigsburg | Original Chinesisches Noodle House</title>
+    <meta
+      name="description"
+      content="BigBowl Ludwigsburg: hausgemachte frische Nudeln, Biangbiang, Ban Mian, Nudelsuppen, Dumplings und Offline-Zahlung vor Ort."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="BigBowl Ludwigsburg Startseite">
+        <span class="brand-mark" aria-hidden="true">大碗</span>
+        <span>
+          <strong>BigBowl</strong>
+          <small data-i18n="brandSub">Ludwigsburg Noodle House</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a href="#bestellen" data-i18n="navOrder">Bestellen</a>
+        <a href="#karte" data-i18n="navMenu">Speisekarte</a>
+        <a href="#allergene" data-i18n="navAllergens">Allergene</a>
+        <a href="#kontakt" data-i18n="navContact">Kontakt</a>
+        <a href="legal/impressum.html" data-i18n="navImprint">Impressum</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Sprache wählen">
+          <button class="lang-button active" type="button" data-lang="de">DE</button>
+          <button class="lang-button" type="button" data-lang="zh">中文</button>
+          <button class="lang-button" type="button" data-lang="en">EN</button>
+        </div>
+        <button class="cart-toggle" type="button" data-cart-jump aria-label="Warenkorb anzeigen">
+          <span class="cart-icon" aria-hidden="true">+</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Original Chinesisches Noodle House</p>
+          <h1 id="hero-title">
+            <span>BIG BOWL</span>
+            <span>NOODLE HOUSE</span>
+          </h1>
+          <p data-i18n="heroText">
+            Hausgemachte frische Nudeln, Biangbiang nach nordchinesischer Art und große Schalen für
+            den Besuch in Ludwigsburg.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#bestellen" data-i18n="heroOrder">Online vormerken</a>
+            <a class="button ghost" href="assets/bigbowl-menu-2025.pdf" data-i18n="heroPdf">PDF-Speisekarte</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Handgezogene Nudeln bei BigBowl">
+          <img src="assets/bigbowl-hero.jpg" alt="Handgezogene Nudeln">
+          <div class="hero-card">
+            <span data-i18n="heroCardTop">Frische Nudeln</span>
+            <strong data-i18n="heroCardMain">täglich hausgemacht</strong>
+          </div>
+        </div>
+
+        <dl class="service-strip" aria-label="Serviceinformationen">
+          <div>
+            <dt data-i18n="hoursLabel">Öffnungszeiten</dt>
+            <dd data-i18n="hoursValue">Di-So 11:30-22:00</dd>
+          </div>
+          <div>
+            <dt data-i18n="paymentLabel">Zahlung</dt>
+            <dd data-i18n="paymentValue">Bar / EC ab 15 €</dd>
+          </div>
+          <div>
+            <dt data-i18n="addressLabel">Adresse</dt>
+            <dd>Seestraße 6</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="order-shell" id="bestellen" aria-labelledby="order-title">
+        <div class="order-main">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="orderEyebrow">Speisekarte 2025</p>
+            <h2 id="order-title" data-i18n="orderTitle">Gerichte online auswählen</h2>
+            <p data-i18n="orderText">
+              Auswahl vormerken, im Restaurant bezahlen. Kartenzahlung ist laut Speisekarte mit EC-Karte ab 15 € möglich; Kreditkarten werden nicht angenommen.
+            </p>
+          </div>
+
+          <div class="toolbar" aria-label="Bestelloptionen">
+            <div class="segmented" role="group" aria-label="Bestellart">
+              <button class="segment active" type="button" data-order-type="pickup" data-i18n="pickup">Abholung</button>
+              <button class="segment" type="button" data-order-type="dinein" data-i18n="dinein">Im Restaurant</button>
+            </div>
+            <div class="category-tabs" role="group" aria-label="Kategorie filtern">
+              <button class="chip active" type="button" data-category="all" data-i18n="catAll">Alle</button>
+              <button class="chip" type="button" data-category="starters" data-i18n="catStarters">Starters</button>
+              <button class="chip" type="button" data-category="dumplings" data-i18n="catDumplings">Dumplings</button>
+              <button class="chip" type="button" data-category="noodles" data-i18n="catNoodles">Nudeln</button>
+              <button class="chip" type="button" data-category="rice" data-i18n="catRice">Reis</button>
+              <button class="chip" type="button" data-category="drinks" data-i18n="catDrinks">Getränke</button>
+            </div>
+          </div>
+
+          <div class="signature-panel">
+            <img src="assets/bigbowl-food-2.jpg" alt="Chinesische Gewürze">
+            <div>
+              <span data-i18n="signatureKicker">Aus der Karte</span>
+              <strong data-i18n="signatureTitle">Biangbiang, Ban Mian und Nudelsuppen</strong>
+              <p data-i18n="signatureText">
+                Die Auswahl unten ist eine kundentaugliche digitale Vorschau aus der BigBowl Speisekarte 2025.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-grid" id="karte" data-menu-list aria-live="polite"></div>
+        </div>
+
+        <aside class="cart-panel" id="warenkorb" aria-labelledby="cart-title">
+          <div class="cart-top">
+            <div>
+              <p class="eyebrow" data-i18n="cartEyebrow">Vormerkung</p>
+              <h2 id="cart-title" data-i18n="cartTitle">Deine Auswahl</h2>
+            </div>
+            <span class="status-pill" data-method-label>Abholung</span>
+          </div>
+
+          <div class="cart-items" data-cart-items>
+            <p class="empty-state" data-i18n="cartEmpty">Noch nichts ausgewählt.</p>
+          </div>
+
+          <dl class="totals">
+            <div>
+              <dt data-i18n="subtotal">Zwischensumme</dt>
+              <dd data-subtotal>0,00&nbsp;€</dd>
+            </div>
+            <div>
+              <dt data-i18n="paymentDue">Zahlung</dt>
+              <dd data-i18n="offlinePay">vor Ort</dd>
+            </div>
+            <div class="grand-total">
+              <dt data-i18n="total">Gesamt</dt>
+              <dd data-total>0,00&nbsp;€</dd>
+            </div>
+          </dl>
+
+          <form class="checkout-form" data-checkout-form>
+            <label>
+              <span data-i18n="nameLabel">Name</span>
+              <input type="text" name="name" data-i18n-placeholder="namePlaceholder" placeholder="Vorname Nachname" required>
+            </label>
+            <label>
+              <span data-i18n="phoneLabel">Telefon</span>
+              <input type="tel" name="phone" placeholder="+49 ..." required>
+            </label>
+            <label>
+              <span data-i18n="timeLabel">Wunschzeit</span>
+              <select name="time">
+                <option data-i18n="soon">So bald wie möglich</option>
+                <option>12:00</option>
+                <option>12:30</option>
+                <option>18:00</option>
+                <option>18:30</option>
+                <option>19:00</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="noteLabel">Hinweis</span>
+              <textarea name="note" rows="3" data-i18n-placeholder="notePlaceholder" placeholder="z. B. weniger Chili, Allergiehinweis"></textarea>
+            </label>
+
+            <div class="payment-note">
+              <strong data-i18n="paymentNoteTitle">Zahlung erst im Restaurant.</strong>
+              <span data-i18n="paymentNoteText">Barzahlung oder EC-Karte ab 15 €. Kreditkartenzahlungen sind laut Speisekarte nicht möglich.</span>
+            </div>
+
+            <button class="button primary checkout-button" type="submit" data-i18n="checkout">Vormerkung anzeigen</button>
+            <p class="form-message" data-form-message role="status"></p>
+          </form>
+        </aside>
+      </section>
+
+      <section class="feature-band" aria-labelledby="fresh-title">
+        <div>
+          <p class="eyebrow" data-i18n="freshEyebrow">Hausgemachte Nudeln</p>
+          <h2 id="fresh-title" data-i18n="freshTitle">Helle Bühne für große Schalen</h2>
+          <p data-i18n="freshText">
+            Moderne chinesische Anmutung: viel Weißraum, klare Karten, warme Akzente und echte Bilder aus dem Restaurantauftritt.
+          </p>
+        </div>
+        <div class="image-pair">
+          <img src="assets/bigbowl-food-1.jpg" alt="Nudelgericht">
+          <img src="assets/bigbowl-food-3.jpg" alt="Tischset mit Stäbchen und Saucen">
+        </div>
+      </section>
+
+      <section class="info-band" id="allergene" aria-labelledby="allergen-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="allergenEyebrow">Transparenz</p>
+          <h2 id="allergen-title" data-i18n="allergenTitle">Allergene aus der Speisekarte</h2>
+          <p data-i18n="allergenText">
+            Die Kennzeichen folgen der BigBowl Speisekarte. Kreuzkontaminationen können laut Hinweis nicht ausgeschlossen werden.
+          </p>
+        </div>
+        <div class="allergen-grid">
+          <span><strong>a</strong> <span data-i18n="algA">Eier & Eierzeugnisse</span></span>
+          <span><strong>b</strong> <span data-i18n="algB">Erdnüsse & Erdnusserzeugnisse</span></span>
+          <span><strong>c</strong> <span data-i18n="algC">Fisch & Fischerzeugnisse</span></span>
+          <span><strong>d</strong> <span data-i18n="algD">Krebstiere & Krebserzeugnisse</span></span>
+          <span><strong>e</strong> <span data-i18n="algE">Sellerie & Sellerieerzeugnisse</span></span>
+          <span><strong>f</strong> <span data-i18n="algF">Sesam & Sesamerzeugnisse</span></span>
+          <span><strong>g</strong> <span data-i18n="algG">Soja & Sojaerzeugnisse</span></span>
+          <span><strong>i</strong> <span data-i18n="algI">Glutenhaltiges Getreide</span></span>
+          <span><strong>j</strong> <span data-i18n="algJ">Milch & Milcherzeugnisse</span></span>
+        </div>
+        <a class="inline-link" href="legal/allergene.html" data-i18n="allergenLink">Vollständige Allergenhinweise ansehen</a>
+      </section>
+
+      <section class="restaurant-band" id="kontakt" aria-labelledby="visit-title">
+        <div>
+          <p class="eyebrow" data-i18n="visitEyebrow">Besuch</p>
+          <h2 id="visit-title" data-i18n="visitTitle">BigBowl Restaurant Ludwigsburg</h2>
+          <p data-i18n="visitText">
+            Seestraße 6, mitten in Ludwigsburg. Für Rückfragen und Vorbestellungen telefonisch erreichbar.
+          </p>
+        </div>
+        <div class="visit-list">
+          <div>
+            <strong data-i18n="addressLabel">Adresse</strong>
+            <span>Seestraße 6, 71638 Ludwigsburg</span>
+          </div>
+          <div>
+            <strong data-i18n="phoneLabel">Telefon</strong>
+            <span>07141 4871268</span>
+          </div>
+          <div>
+            <strong data-i18n="hoursLabel">Öffnungszeiten</strong>
+            <span data-i18n="fullHours">Mo geschlossen, Di-So 11:30-22:00</span>
+          </div>
+          <div>
+            <strong data-i18n="websiteLabel">Website</strong>
+            <span>bigbowl-ludwigsburg.de</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>BigBowl Ludwigsburg</strong>
+        <p data-i18n="footerText">Statische Frontend-Vorschau auf Basis der öffentlichen Website und Speisekarte 2025.</p>
+      </div>
+      <nav aria-label="Rechtliche Links">
+        <a href="legal/agb.html">AGB</a>
+        <a href="legal/widerruf.html">Widerrufsbelehrung</a>
+        <a href="legal/zahlung-lieferung.html">Zahlung &amp; Lieferung</a>
+        <a href="legal/allergene.html">Allergenhinweise</a>
+        <a href="legal/impressum.html">Impressum</a>
+        <a href="legal/datenschutz.html">Datenschutz</a>
+      </nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
